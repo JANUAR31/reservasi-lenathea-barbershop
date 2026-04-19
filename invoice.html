@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invoice</title>
+    <style>
+        body {
+            background-color: rgba(0, 0, 0, 0.5);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            background-color: #fff;
+            border-radius: 30px;
+            padding: 20px;
+        }
+
+        .content-invoice {
+            display: flex;
+            flex-wrap: wrap;
+            width: 80%;
+            margin: 0 auto;
+            justify-content: space-between;
+        }
+
+        h1, h2 {
+            color: #333;
+            text-align: center;
+            width: 100%;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            text-align: center;
+        }
+
+        .btn a {
+            display: inline-block;
+            text-decoration: none;
+            padding: 10px 20px;
+            background-color: #008604;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+    @media (max-width: 768px) {
+        .container {
+            width: 100%;
+            border-radius: 0;
+        }
+
+        .content-invoice {
+            flex-direction: column;
+        }
+
+        ul {
+            width: 100%;
+            text-align: center;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div class='container'>
+        <h1>Reservasi Berhasil!</h1>
+        <h2>Silahkan Download Invoice Berikut</h2>
+        <div class='content-invoice'>
+            <ul>
+                <li>Nama</li>
+                <li>Nomor Hp </li>
+                <li>Layanan </li>
+                <li>Tanggal Reservasi </li>
+                <li>Asal Kota</li>
+                <li>Outlet</li>
+                <li>Barberman</li>
+                <li>Jam Reservasi</li>
+            </ul>
+            <ul>
+            <li>:Januar Putra Wicaksana</li>
+            <li>:085602834126</li>
+            <li>:Hair Cut</li>
+            <li>:2023-11-13</li>
+            <li>:Karanganyar</li>
+            <li>:Outlet UD01-Kota Timur</li>
+            <li>:BUDI</li>
+            <li>:12.00</li>
+
+            </ul>
+        </div>
+        <div class='btn'>
+            <a href='generatePDF.php' target='_blank'>Download Invoice</a>
+        </div>
+    </div>
+</body>
+</html>

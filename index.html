@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Reservasi Pangkas Rambut</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <script src="https://kit.fontawesome.com/04add35930.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header id="header">
+      <div class="header-content-div">
+        <a href="index.html">
+          <img src="img/logo.png" alt="Company Logo" id="header-img"
+        /></a>
+        <nav id="nav-bar">
+          <div class="nav-item">
+            <a href="index.html" class="nav-link">HOME</a>
+            <a href="service.html" class="nav-link">SERVICES</a>
+            <a href="model.html" class="nav-link">MODEL</a>
+            <a href="store.html" class="nav-link">STORE LOCATION</a>
+          </div>
+          <div class="menu-toggle">
+            <input type="checkbox" />
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="reservasi-button">
+        <a href="addreservasi.php" class="rsv-btn">Reservasi</a>
+      </div>
+      <div
+        id="carouselExampleAutoplaying"
+        class="carousel slide"
+        data-bs-ride="carousel"
+        style="top: 0"
+      >
+        <div class="carousel-inner carousel">
+          <div class="carousel-item active gambar-slide">
+            <img
+              src="img/home2.jpg"
+              class="d-block w-100 "
+              alt="..."
+              style="height: 90vh;"
+            />
+
+            <!-- <div class="carousel-caption position-absolute">
+              <h1
+                class="position-absolute"
+                style="
+                  font-size: 4rem;
+                  color: #fff;
+                  text-shadow: 1px 1px 3px rgba(1, 1, 3, 0.5);
+                  line-height: 1.2;
+                  margin-left: -30px;
+                  margin-top: -40rem;
+                "
+              >
+                Pangkas Rambutmu Di Sini
+              </h1>
+              <a
+                href="addreservasi.php"
+                class="btn position-absolute"
+                style="
+                  margin-left: -50rem;
+                  margin-top: -30rem;
+                  display: inline-block;
+                  padding: 1rem 2rem;
+                  font-size: 1.6rem;
+                  color: #fff;
+                  background-color: rgb(201, 104, 40);
+                  border-radius: 0.5rem;
+                  box-shadow: 1px 1px 3px rgba(1, 1, 3, 0.5);
+                "
+                >Reservasi Sekarang</a
+              >
+            </div> -->
+          </div>
+          <div class="carousel-item">
+            <img src="img/home3.jpg" class="d-block w-100" alt="..." style="height: 90vh;" />
+          </div>
+          <div class="carousel-item">
+            <img src="img/home1.jpg" class="d-block w-100" alt="..." style="height: 90vh;"/>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleAutoplaying"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleAutoplaying"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <!--Hero Section End-->
+      <!--<section id="home-sec" class="flexible home-sec">
+          <div class="eye-grabber">
+            <h1>Promo</h1>
+          </div>
+        </section>-->
+      <section id="our-service" class="sec-padding">
+        <h3 class="section-heading">OUR SERVICES</h3>
+        <div class="sec-content-div">
+          <div class="tile">
+            <a style="text-decoration: none" href="addreservasi.php">
+              <img src="https://img.freepik.com/free-photo/closeup-man-getting-head-massage-relaxing-with-eyes-closed-spa_637285-1721.jpg?size=626&ext=jpg&ga=GA1.1.117626538.1688630859&semt=ais" alt="photo of pijit" />
+              <h4>Scalp Massage</h4></a
+            >
+          </div>
+          <div class="tile">
+            <a style="text-decoration: none" href="addreservasi.php">
+              <img src="https://menshaircuts.com/wp-content/uploads/2021/10/tp-mens-hair-dye-1.jpg" alt="photo of hair coloring" />
+              <h4>Hair Coloring</h4></a
+            >
+          </div>
+          <div class="tile">
+            <a style="text-decoration: none" href="addreservasi.php">
+              <img src="https://giovanibarbershop.com/wp-content/uploads/2020/01/Hair-Tatoo.jpg" alt="photo of hair tattoo" />
+              <h4>Hair Tatto</h4></a
+            >
+          </div>
+          <div class="tile">
+            <a style="text-decoration: none" href="addreservasi.php">
+              <img src="https://img.freepik.com/free-photo/hairdresser-combing-hair-close-up_23-2149141717.jpg?size=626&ext=jpg&ga=GA1.1.117626538.1688630859&semt=ais" alt="photo of smoothing" />
+              <h4>Smoothing</h4></a
+            >
+            <p></p>
+          </div>
+          
+        </div>
+        <div class="section-heading">
+          <a href="service.html">Selengkapnya</a>
+        </div>        
+        </div>
+      </section>
+
+      <section id="our-model" class="sec-padding">
+        <h3 class="section-heading">OUR MODEL</h3>
+        <div class="sec-content-div">
+          <div class="tile">
+            <a style="text-decoration: none" href="addreservasi.php">
+              <img src="https://menshaircuts.com/wp-content/uploads/2023/02/tp-low-fade-haircut-1.jpg" alt="photo of pijit" />
+              <h4>Taper Fade</h4></a
+            >
+          </div>
+          <div class="tile">
+            <a style="text-decoration: none" href="addreservasi.php">
+              <img src="https://o-cdn-cas.sirclocdn.com/parenting/images/buzz-cut.width-800.format-webp_0M4gcuf.webp" alt="photo of pijit" />
+              <h4>Buzz Cut</h4></a
+            >
+          </div>
+          <div class="tile">
+            <a style="text-decoration: none" href="addreservasi.php">
+              <img src="https://img.freepik.com/free-photo/stylish-man-sitting-barbershop_1157-20487.jpg?size=626&ext=jpg&ga=GA1.1.117626538.1688630859&semt=ais" alt="photo of hair tattoo" />
+              <h4>Pompadour</h4></a
+            >
+          </div>
+          <div class="tile">
+            <a style="text-decoration: none" href="addreservasi.php">
+              <img src="https://cdn.idntimes.com/content-images/post/20221107/cover-artikel-two-block-c5f3f99e225c34f574e558e91497b080_600x400.jpeg" alt="photo of smoothing" />
+              <h4>Two Block</h4></a
+            >
+            <p></p>
+          </div>
+          
+        </div>
+        <div class="section-heading">
+          <a href="model.html">Selengkapnya</a>
+        </div>       
+      </section>
+
+      
+
+      <section id="about-us" class="sec-padding">
+        <div class="footer">
+          <div class="footer-box">
+            <h2>Tentang Kami</h2>
+            <a href="">Informasi</a>
+            <br>
+            <a href="">Lokasi Toko</a>
+          </div>
+          <div class="footer-box">
+            <h2>Bantuan</h2>
+            <a href="">FAQ</a>
+            <br>
+            <a href="">Cara Reservasi</a>
+            <br>
+            <a href="">Kebijakan Privasi</a>
+          </div>
+          <div class="footer-box">
+            <h2>Hubungi Kami</h2>
+            <a href="">(012) 3456789</a>
+            <br>
+            <a href="">customerchat@lenathea.co.id</a>
+            <br>
+            <a href="">Customer Service</a>
+          </div>
+          <div class="footer-box">
+            <h2> Ikuti Kami</h2>
+              <div class="sosmed">
+                  <div class="instagram">
+                      <a href="https://www.instagram.com"><i class="fab fa-instagram"></i>Lenathea Barbershop</a>
+                  </div>
+                  <div class="facebook">
+                      <a href="https://www.facebook.com"><i class="fab fa-facebook"></i>Lenathea Barbershop</a>
+                  </div>
+                  <div class="youtube">
+                      <a href="https://www.youtube.com"><i class="fab fa-youtube"></i>Lenathea ID</a>
+                  </div>
+                  <div class="tiktok">
+                      <a href="https://www.tiktok.com"><i class="fab fa-tiktok"></i>Barber Lena</a>
+                  </div>
+              </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      Created by
+      <a href="#" style="color :black">Reservasi Pangkas Rambut A2</a>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      menuToggle = document.querySelector(".menu-toggle input");
+      menuToggle.onclick = function () {
+        navBar = document.querySelector(".nav-item");
+        navBar.classList.toggle("slide");
+      };
+    </script>
+  </body>
+</html>

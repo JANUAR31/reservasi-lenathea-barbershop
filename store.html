@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Store</title>
+    <link rel="stylesheet" href="store.css" />
+  </head>
+  <body>
+    <header id="header">
+      <div class="header-content-div">
+        <a href="index.html">
+          <img src="img/logo.png" alt="Company Logo" id="header-img"
+        /></a>
+        <nav id="nav-bar">
+          <div class="nav-item">
+            <a href="index.html" class="nav-link">HOME</a>
+            <a href="service.html" class="nav-link">SERVICES</a>
+            <a href="model.html" class="nav-link">MODEL</a>
+            <a href="store.html" class="nav-link">STORE LOCATION</a>
+          </div>
+          <div class="menu-toggle">
+            <input type="checkbox" />
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <div class="main">
+      <div class="reservasi-button">
+        <a href="addreservasi.php" class="rsv-btn">Reservasi</a>
+      </div>
+      <h1>Store Location</h1>
+      <div class="location-store">
+        <h2>Lenathea Barbershop Kota Barat</h2>
+        <p>
+          Dekat SOCKIDS SOLO, Jl. Mawar No.231, badran,Laweyan, Surakarta City,
+          Central Java 57142
+        </p>
+        <div class="jam-operasional">10:00 - 20:00</div>
+        <div class="map-location">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2626.6733169183867!2d110.80294095959921!3d-7.563303928020357!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zN8KwMzMnNDcuMCJTIDExMMKwNDgnMjIuOSJF!5e0!3m2!1sid!2sid!4v1697702545087!5m2!1sid!2sid"
+            width="100%"
+            height="350"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+      <hr />
+      <div class="location-store">
+        <h2>Lenathea Barbershop Kota Timur</h2>
+        <p>
+          Sukoharjo, Bulakan, Kec. Sukoharjo, Kabupaten Sukoharjo, Jawa Tengah
+        </p>
+        <div class="jam-operasional">10:00 - 20:00</div>
+        <div class="map-location">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2626.6733169183867!2d110.80294095959921!3d-7.563303928020357!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zN8KwMzMnNDcuMCJTIDExMMKwNDgnMjIuOSJF!5e0!3m2!1sid!2sid!4v1697702545087!5m2!1sid!2sid"
+            width="100%"
+            height="350"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+      <hr />
+      <div class="location-store">
+        <h2>Lenathea Barbershop Kota Selatan</h2>
+        <p>
+          Manggung, Cangakan, Kec. Karanganyar, Kabupaten Karanganyar, Jawa Tengah 57716
+        </p>
+        <div class="jam-operasional">10:00 - 20:00</div>
+        <div class="map-location">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2626.6733169183867!2d110.80294095959921!3d-7.563303928020357!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zN8KwMzMnNDcuMCJTIDExMMKwNDgnMjIuOSJF!5e0!3m2!1sid!2sid!4v1697702545087!5m2!1sid!2sid"
+            width="100%"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+      <hr />
+    </div>
+
+    <script>
+      menuToggle = document.querySelector(".menu-toggle input");
+      menuToggle.onclick = function () {
+        navBar = document.querySelector(".nav-item");
+        navBar.classList.toggle("slide");
+      };
+    </script>
+  </body>
+</html>
